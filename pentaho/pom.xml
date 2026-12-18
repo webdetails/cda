@@ -243,6 +243,11 @@
       <artifactId>eigenbase-resgen</artifactId>
       <scope>test</scope>
     </dependency>
+    <dependency>
+      <groupId>com.hitachivantara.security.web</groupId>
+      <artifactId>security-web-server-model-impl</artifactId>
+      <scope>provided</scope>
+    </dependency>
   </dependencies>
   <build>
     <resources>
